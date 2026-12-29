@@ -124,6 +124,26 @@ If the user says "just draft it" or "don't push yet", pass `--draft` to the publ
 
 The script prints the URL. Pass it through verbatim. If the script printed a warning about a failed push, surface that to the user — don't bury it.
 
+## Decision list
+
+When you hand over a report, list the choices you made that the user did not
+specify, so they can check them before building on the result. Put the list in your
+reply, not in the HTML, because the report may be shared.
+
+- Put the choice with the most effect on the result first. Number each decision,
+  letter the alternatives, and mark the one you used.
+- Include definitions, scope, and edge cases you filled in, not only matters of style.
+- When the user replies "1b, 3a", change those items and whatever depends on them.
+  Leave the rest as it is, and say what changed.
+- Skip choices that do not affect the result. If you decided nothing for the user,
+  leave the list out.
+
+Example:
+
+- `1. Headline number: a. average score (used) / b. worst-case score`
+- `2. Failed runs: a. left out and noted (used) / b. counted as zero`
+- `3. Look: a. neutral, dense tables (used) / b. editorial, large charts`
+
 ## When NOT to use this skill
 
 - One-line answers.
