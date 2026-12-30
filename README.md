@@ -6,6 +6,8 @@ A Claude Code skill that makes Claude generate **rich, interactive HTML reports*
 
 ---
 
+[HTML source](index.html) · [Reports](reports) · [License](LICENSE)
+
 ## Why?
 
 Claude defaults to markdown for everything. Markdown is fine for plain text, but the moment your output has data, comparisons, code, or detail readers want to navigate, you want HTML:
